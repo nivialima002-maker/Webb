@@ -1,0 +1,93 @@
+body {                                              
+    font-family: Arial, sans-serif; /*font-family: Arial, sans-serif; → Define a fonte do site como Arial */    
+    margin: 0;              /*Remove a margem padrão do navegador.*/
+    padding: 0;             /*Remove o espaçamento interno padrão.*/
+    line-height: 1.6;       /*Aumenta o espaçamento entre linhas para melhorar a leitura.*/
+    background-color: #f5f7fa;    /*Define a cor de fundo da página (cinza bem claro).*/
+    color: #333;            /*Define a cor padrão do texto (cinza escuro).*/
+}
+
+header {                    /*Cabeçalho*/
+    background: #4CAF50;    /*Fundo Verde*/
+    color: white;           /*Texto Branco*/
+    padding: 20px 0;            /*Espaçamento interno (20px em cima e embaixo).*/
+    text-align: center;         /*Texto Centralizado*/
+}
+
+nav ul {                /*  lista Não ordenada*/
+    list-style: none;   /*Remove os marcadores (bolinhas) da lista.*/
+    padding: 0;         /*Remove o espaçamento interno.*/
+}
+
+nav ul li {
+    display: inline;    /*Coloca os itens da lista lado a lado.*/
+    margin: 0 15px;     /*Espaçamento lateral entre os itens*/
+}
+
+nav ul li a {           
+    color: white;           /*Links em branco.*/
+    text-decoration: none;  /*Remove o sublinhado.*/
+    font-weight: bold;      /*Deixa o texto em negrito*/
+}
+
+.banner img {           /**/
+    width: 100%;        /*A imagem ocupa toda a largura disponível.*/
+    height: auto;       /*Mantém a proporção original.*/
+    display: block;        /*Remove espaços extras abaixo da imagem.*/
+}
+
+section {
+    padding: 20px;      /*Espaçamento interno*/
+    max-width: 800px;   /*Limita a largura máxima.*/
+    margin: auto;       /*Centraliza a seção na página*/
+    text-align: center; /*Centraliza o conteúdo.*/
+}
+
+h2 {
+    color: #4CAF50; /*Titulo cor verde*/
+}
+
+ul li {
+    margin-bottom: 10px; /*Espaço abaixo de cada item.*/
+    text-align: left;   /*Alinha o texto à esquerda.*/
+}
+
+section img {           /**/
+    max-width: 100%;    /*Imagem não ultrapassa a largura do container.*/
+    margin-top: 15px;   /*Espaço acima da image*/
+    border-radius: 8px; /*Arredonda as bordas.*/
+}
+
+form {
+    background: #e8f5e9; /*Fundo verde claro.*/
+    padding: 20px;      /*Espaçamento Interno*/
+    border-radius: 8px; /*Borda Arredondadas*/
+    text-align: left;   /*Texto à esquerda*/
+}
+
+form input, form button {
+    width: 100%;       /* Ocupa toda a largura*/
+    padding: 10px;      /*Espaçamento Interno*/
+    margin-top: 8px;    /*Espaço acima.*/
+    border: 1px solid #ccc; /*Borda cinza clara.*/
+    border-radius: 5px;     /*borda arredondada*/
+}
+
+form button {
+    background: #4CAF50;        /*Fundo Verde*/
+    color: white;               /*Texto Branco*/
+    border: none;               /*Sem borda*/
+    cursor: pointer;            /*Curso do mouse "mãozinha"*/
+}
+
+form button:hover {             /*Muda a cor do botão quando o mouse passa por cima.*/
+    background: #45a049;
+}
+
+footer {
+    background: #333;       /*Fundo cinza escuro.*/
+    color: white;           /*Texto Branco*/
+    text-align: center;         /*Centralizado*/
+    padding: 15px 0;            /*Espaçamento Interno*/
+    margin-top: 20px;           /*Espaço acima do rodapé*/
+}
